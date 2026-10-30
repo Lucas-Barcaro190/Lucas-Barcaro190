@@ -1,4 +1,4 @@
-# Olá, sou o Lucas Barcaro 👋
+# Olá, sou o Lucas Barcaro 
 **Engenharia de Software & Sistemas**  
 Cascavel / Joinville - BR
 
